@@ -44,7 +44,7 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 
 | | |
 |:---:|:---|
-| 🔭 | Building **University AI Chatbot** (5-Agent RAG) |
+| 🔭 | Building **University AI Chatbot** (6-Agent RAG) |
 | 🌱 | Learning **GraphRAG, ColBERT, Advanced LangGraph** |
 | 🎯 | Targeting **Remote AI / Agentic AI Engineer** roles |
 | 💬 | Ask me about **Agentic AI, LangGraph, Medical DL** |
@@ -128,7 +128,7 @@ graph LR
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:6a0572&height=6" width="100%"/>
 
-### 🧠 NeuroAI — Brain Tumor Segmentation & Clinical Analysis System
+### 🧠 NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)
 > Final Year Project — Lead Architect
 
 
@@ -165,7 +165,7 @@ A clinical-grade AI system for automated MRI-based brain tumor segmentation and 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
 ### 📊 Agentic GPA Calculation System
->  End-to-End LangGraph Pipeline — Tech Lead (3-Engineer Team)
+>  End-to-End LangGraph Pipeline — Tech Lead 
 
 
 
@@ -211,7 +211,7 @@ A fully autonomous GPA system with Streamlit Human-in-the-Loop dashboard — zer
 
 (https://youtu.be/YpSCygFuMA8)
 
-A production-grade university chatbot on a 5-specialist-agent LangGraph architecture with advanced retrieval.
+A production-grade university chatbot on a 6-specialist-agent LangGraph architecture with advanced retrieval.
 
 <details>
 <summary><b>🔍 Click to explore project details</b></summary>
@@ -219,7 +219,7 @@ A production-grade university chatbot on a 5-specialist-agent LangGraph architec
 
 | Component | Details |
 |---|---|
-| 🤖 **Agent Architecture** | 5 specialist agents: Admissions, Academic, Events, Library, General |
+| 🤖 **Agent Architecture** | 6 specialist agents: Admissions, Academic, Events, Library, General |
 | 🔍 **Hybrid Retrieval** | ChromaDB dense + BM25 sparse via Reciprocal Rank Fusion |
 | 🎯 **Reranking** | Cross-encoder reranking for precision-optimized results |
 | 🕸️ **GraphRAG** | Knowledge graph-enhanced multi-hop retrieval |
