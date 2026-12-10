@@ -105,6 +105,7 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:6a0572&height=6" width="100%"/>
 
 <h3 align="center"><img src="assets/h-neuroai.svg" alt="NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)"/></h3>
+
 > Final Year Project — Team Lead (team of 3)
 
 
@@ -139,6 +140,7 @@ An AI system for automated brain tumor segmentation on MRI scans, with grade pre
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
 <h3 align="center"><img src="assets/h-gpa.svg" alt="Agentic GPA Calculation System"/></h3>
+
 >  End-to-End LangGraph Pipeline — Solo project
 
 
@@ -175,6 +177,7 @@ A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:ff6b35&height=6" width="100%"/>
 
 <h3 align="center"><img src="assets/h-uoli.svg" alt="UOLI AI Assistant — Multi-Agent RAG Chatbot"/></h3>
+
 > Built alone — awaiting university deployment
 
 
