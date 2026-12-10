@@ -8,9 +8,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-71a711376)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-ai-engineer)
 &nbsp;
-[![Email](https://img.shields.io/badge/Gmail-arif.cs.bs%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arif.cs.bs@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-arifeng171%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifeng171@gmail.com)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-Arifkhan171-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arifkhan171)
 
@@ -22,7 +22,7 @@
 &nbsp;
 ![Location](https://img.shields.io/badge/Based_In-Pakistan-6a0572?style=flat-square)
 &nbsp;
-![Experience](https://img.shields.io/badge/Experience-3%2B_Years_AI-ff6b35?style=flat-square)
+![Experience](https://img.shields.io/badge/Building_AI-Since_2023-ff6b35?style=flat-square)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 > *"I don't just build models — I build complete, production-ready AI systems, end-to-end."*
 
-I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from **University of Loralai** and **3+ years** of experience building AI systems from scratch to production deployment.
+I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from **University of Loralai** and I have been building AI systems since 2023. Portfolio: **[arif-khan-portfolio.vercel.app](https://arif-khan-portfolio.vercel.app)**
 
 <br/>
 
@@ -44,12 +44,12 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 
 | | |
 |:---:|:---|
-| 🔭 | Building **University AI Chatbot** (6-Agent RAG) |
+| 🔭 | Built the **UOLI AI Assistant** alone (6-agent RAG chatbot) |
 | 🌱 | Learning **GraphRAG, ColBERT, Advanced LangGraph** |
 | 🎯 | Targeting **Remote AI / Agentic AI Engineer** roles |
 | 💬 | Ask me about **Agentic AI, LangGraph, Medical DL** |
-| ⚡ | Fun fact: **Zero Python to Production AI** in 4 years |
-| 📧 | **arif.cs.bs@gmail.com** |
+| ⚡ | Fun fact: **from zero Python in 2022 to AI Engineer** |
+| 📧 | **arifeng171@gmail.com** |
 
 </td>
 <td valign="top" width="50%">
@@ -129,7 +129,7 @@ graph LR
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:6a0572&height=6" width="100%"/>
 
 ### 🧠 NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)
-> Final Year Project — Lead Architect
+> Final Year Project — Team Lead (team of 3)
 
 
 
@@ -137,7 +137,7 @@ graph LR
 
 (https://youtu.be/zeKYup9Rga8)
 
-A clinical-grade AI system for automated MRI-based brain tumor segmentation and clinical report generation.
+An AI system for automated brain tumor segmentation on MRI scans, with grade prediction and clinical PDF reports.
 
 <details>
 <summary><b>🔍 Click to explore project details</b></summary>
@@ -146,18 +146,18 @@ A clinical-grade AI system for automated MRI-based brain tumor segmentation and 
 | Component | Details |
 |---|---|
 | 📥 **Scan Ingestion** | Automated MRI loading, preprocessing and normalization |
-| 🔬 **Multi-Class Detection** | Glioma, meningioma, pituitary, no-tumor classification |
-| 🎯 **Boundary Segmentation** | Pixel-level tumor boundaries via CNN encoder-decoder |
+| 🔬 **Segmentation** | 3-model ensemble (DynUNet, SwinUNETR, SegResNet) on BraTS 2020, Whole Tumor Dice above 89% |
+| 🎯 **Grade Prediction** | XGBoost HGG/LGG classifier with SHAP, 30 radiomics features per scan |
 | 📋 **Clinical Reports** | Automated per-patient report generation |
-| 🖥️ **Interface** | Diagnostic dashboard with visual annotation overlays |
+| 🖥️ **Interface** | Streamlit app with 3D MRI viewer and scan history comparison |
 
 </details>
 
 <br/>
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![MONAI](https://img.shields.io/badge/MONAI-00ADEF?style=flat-square&logo=python&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -165,7 +165,7 @@ A clinical-grade AI system for automated MRI-based brain tumor segmentation and 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
 ### 📊 Agentic GPA Calculation System
->  End-to-End LangGraph Pipeline — Tech Lead 
+>  End-to-End LangGraph Pipeline — Solo project
 
 
 
@@ -173,7 +173,7 @@ A clinical-grade AI system for automated MRI-based brain tumor segmentation and 
 
 (https://youtu.be/Z2Cbma3yKYY)*
 
-A fully autonomous GPA system with Streamlit Human-in-the-Loop dashboard — zero manual calculation.
+A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-in-the-Loop review app.
 
 <details>
 <summary><b>🔍 Click to explore project details</b></summary>
@@ -186,8 +186,8 @@ A fully autonomous GPA system with Streamlit Human-in-the-Loop dashboard — zer
 | 🧮 **GPA Engine** | HEC Pakistan formula — GPA and CGPA with letter grades |
 | 🗄️ **Data Layer** | SQLAlchemy ORM to PostgreSQL / SQLite with audit trails |
 | 📜 **Transcripts** | Auto-generates formatted student transcripts |
-| 🖥️ **Dashboard** | Streamlit HITL review with approval workflow |
-| 👥 **Team** | Led 3-engineer team with full GitHub branch and PR workflow |
+| 🖥️ **Dashboard** | Next.js + FastAPI for 3 roles, Streamlit HITL review with approval workflow |
+| 👤 **Team** | Solo project: designed and built alone |
 
 </details>
 
@@ -202,8 +202,8 @@ A fully autonomous GPA system with Streamlit Human-in-the-Loop dashboard — zer
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:ff6b35&height=6" width="100%"/>
 
-### 🎓 University AI Chatbot — 5-Agent RAG System
-> Production System — In Active Development
+### 🎓 UOLI AI Assistant — Multi-Agent RAG Chatbot
+> Built alone — awaiting university deployment
 
 
 
@@ -211,7 +211,7 @@ A fully autonomous GPA system with Streamlit Human-in-the-Loop dashboard — zer
 
 (https://youtu.be/YpSCygFuMA8)
 
-A production-grade university chatbot on a 6-specialist-agent LangGraph architecture with advanced retrieval.
+A university chatbot for 11 departments: a LangGraph supervisor routes each question to 1 of 6 specialist agents, with advanced retrieval over 5,825 chunks.
 
 <details>
 <summary><b>🔍 Click to explore project details</b></summary>
@@ -219,14 +219,14 @@ A production-grade university chatbot on a 6-specialist-agent LangGraph architec
 
 | Component | Details |
 |---|---|
-| 🤖 **Agent Architecture** | 6 specialist agents: Admissions, Academic, Events, Library, General |
+| 🤖 **Agent Architecture** | 6 specialist agents: admissions, fees, faculty, campus, policy, general |
 | 🔍 **Hybrid Retrieval** | ChromaDB dense + BM25 sparse via Reciprocal Rank Fusion |
 | 🎯 **Reranking** | Cross-encoder reranking for precision-optimized results |
 | 🕸️ **GraphRAG** | Knowledge graph-enhanced multi-hop retrieval |
 | 🔄 **CRAG** | Corrective RAG for hallucination reduction |
 | 🗂️ **Parent-Child** | Hierarchical chunk retrieval for context coherence |
-| 🌐 **Multilingual** | Planned: English, Urdu, Pashto |
-| 📊 **Observability** | Full tracing and evaluation via LangSmith |
+| 🌐 **Multilingual** | English, Urdu and Roman Urdu |
+| 📊 **Observability** | Custom tracing, 18-page admin dashboard, RAGAS evaluation (faithfulness 0.55 → 0.80) |
 
 </details>
 
@@ -236,7 +236,7 @@ A production-grade university chatbot on a 6-specialist-agent LangGraph architec
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logo=python&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-FFA500?style=flat-square&logo=python&logoColor=white)
-![ColBERT](https://img.shields.io/badge/ColBERT-412991?style=flat-square&logo=python&logoColor=white)
+![Valkey](https://img.shields.io/badge/Valkey_Cache-412991?style=flat-square&logo=redis&logoColor=white)
 ![BM25](https://img.shields.io/badge/BM25-1a0533?style=flat-square&logo=python&logoColor=FFD700)
 
 ---
@@ -319,9 +319,9 @@ A production-grade university chatbot on a 6-specialist-agent LangGraph architec
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-71a711376)
+[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-ai-engineer)
 &nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arif.cs.bs@gmail.com)
+[![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifeng171@gmail.com)
 
 <br/>
 
