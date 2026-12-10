@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="58" viewBox="0 0 527 58" role="img" aria-label="Agentic GPA Calculation System">
+<title>Agentic GPA Calculation System</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1054" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.00" stop-color="#E8743B"/><stop offset="0.25" stop-color="#C62A88"/><stop offset="0.50" stop-color="#7B3FBF"/><stop offset="0.75" stop-color="#2BA89A"/><stop offset="1.00" stop-color="#E8743B"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-527 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<text x="30" y="38.0" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" font-size="25">📊</text>
+<text y="38.0" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.3" fill="url(#g)"><tspan x="63" dy="0.0">Agentic GPA Calculation System</tspan></text>
+<rect x="184" y="50" width="160" height="4" rx="2" fill="url(#g)"/>
+</svg>
