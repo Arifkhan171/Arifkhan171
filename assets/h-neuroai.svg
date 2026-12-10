@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="702" height="90" viewBox="0 0 702 90" role="img" aria-label="NeuroAI — Brain Tumor Segmentation &amp; Clinical Analysis System (3-Engineer Team)">
+<svg xmlns="http://www.w3.org/2000/svg" width="574" height="72" viewBox="0 0 574 72" role="img" aria-label="NeuroAI — Brain Tumor Segmentation &amp; Clinical Analysis System (3-Engineer Team)">
 <title>NeuroAI — Brain Tumor Segmentation &amp; Clinical Analysis System (3-Engineer Team)</title>
 <defs>
-  <linearGradient id="g" x1="0" y1="0" x2="1404" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.00" stop-color="#E8743B"/><stop offset="0.25" stop-color="#C62A88"/><stop offset="0.50" stop-color="#7B3FBF"/><stop offset="0.75" stop-color="#2BA89A"/><stop offset="1.00" stop-color="#E8743B"/>
-    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-702 0" dur="6s" repeatCount="indefinite"/>
+  <linearGradient id="g" x1="0" y1="0" x2="1148" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.00" stop-color="#E8743B"/><stop offset="0.25" stop-color="#C62A88"/><stop offset="0.50" stop-color="#7B3FBF"/><stop offset="0.75" stop-color="#2BA89A"/><stop offset="1.00" stop-color="#E8743B"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-574 0" dur="6s" repeatCount="indefinite"/>
   </linearGradient>
 </defs>
-<text x="30" y="38.0" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" font-size="25">🧠</text>
-<text y="38.0" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.3" fill="url(#g)"><tspan x="63" dy="0.0">NeuroAI — Brain Tumor Segmentation &amp;</tspan><tspan x="63" dy="32.5">Clinical Analysis System (3-Engineer Team)</tspan></text>
-<rect x="271" y="82" width="160" height="4" rx="2" fill="url(#g)"/>
+<text x="30" y="30.2" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" font-size="20">🧠</text>
+<text y="30.2" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.3" fill="url(#g)"><tspan x="57" dy="0.0">NeuroAI — Brain Tumor Segmentation &amp;</tspan><tspan x="57" dy="26.0">Clinical Analysis System (3-Engineer Team)</tspan></text>
+<rect x="232" y="66" width="110" height="3" rx="1.5" fill="url(#g)"/>
 </svg>
