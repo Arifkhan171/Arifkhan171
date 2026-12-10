@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Thanks for visiting. Portfolio: arif-khan-portfolio.vercel.app">
+<title>Thanks for visiting</title>
+<style>
+  .f { stroke-dasharray: 8 10; animation: flow 1.8s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -36; } }
+  .p { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { .f, .p { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#f0955f"/><stop offset="1" stop-color="#4ccfbb"/></linearGradient>
+  <radialGradient id="g1" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#f0955f" stop-opacity=".2"/><stop offset="1" stop-color="#f0955f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="100%" cy="0%" r="55%"><stop offset="0" stop-color="#4ccfbb" stop-opacity=".16"/><stop offset="1" stop-color="#4ccfbb" stop-opacity="0"/></radialGradient>
+  <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".05"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="1199" height="169" rx="18" fill="#12100e" stroke="#332d27"/>
+<rect x=".5" y=".5" width="1199" height="169" rx="18" fill="url(#d)"/>
+<rect x=".5" y=".5" width="1199" height="169" rx="18" fill="url(#g1)"/>
+<rect x=".5" y=".5" width="1199" height="169" rx="18" fill="url(#g2)"/>
+<text x="600" y="46" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f0ece6">Thanks for visiting</text>
+<text x="600" y="72" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="2" fill="#aba197">ARIF-KHAN-PORTFOLIO.VERCEL.APP  ·  OPEN TO REMOTE AI ROLES</text>
+<path d="M60 118 L260 92 L460 120 L660 90 L860 116 L1060 94 L1140 104" fill="none" stroke="url(#ln)" stroke-width="2" opacity=".35"/>
+<path class="f" d="M60 118 L260 92 L460 120 L660 90 L860 116 L1060 94 L1140 104" fill="none" stroke="url(#ln)" stroke-width="2.5"/>
+<circle cx="60" cy="118" r="7" fill="#12100e" stroke="#f0955f" stroke-width="2"/><circle class="p" cx="60" cy="118" r="3" fill="#f0955f" style="animation-delay:0.0s"/><circle cx="260" cy="92" r="7" fill="#12100e" stroke="#f0955f" stroke-width="2"/><circle class="p" cx="260" cy="92" r="3" fill="#f0955f" style="animation-delay:0.35s"/><circle cx="460" cy="120" r="7" fill="#12100e" stroke="#f0955f" stroke-width="2"/><circle class="p" cx="460" cy="120" r="3" fill="#f0955f" style="animation-delay:0.7s"/><circle cx="660" cy="90" r="7" fill="#12100e" stroke="#4ccfbb" stroke-width="2"/><circle class="p" cx="660" cy="90" r="3" fill="#4ccfbb" style="animation-delay:1.0499999999999998s"/><circle cx="860" cy="116" r="7" fill="#12100e" stroke="#4ccfbb" stroke-width="2"/><circle class="p" cx="860" cy="116" r="3" fill="#4ccfbb" style="animation-delay:1.4s"/><circle cx="1060" cy="94" r="7" fill="#12100e" stroke="#4ccfbb" stroke-width="2"/><circle class="p" cx="1060" cy="94" r="3" fill="#4ccfbb" style="animation-delay:1.75s"/>
+</svg>
