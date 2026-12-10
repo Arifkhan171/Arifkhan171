@@ -32,9 +32,13 @@
 
 <h2 align="center"><img src="assets/h-about.svg" alt="About Me"/></h2>
 
-> *"I don't just build models — I build complete, production-ready AI systems, end-to-end."*
+<div align="center">
+
+*"I don't just build models — I build complete, production-ready AI systems, end-to-end."*
 
 I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from **University of Loralai** and I have been building AI systems since 2023. Portfolio: **[arif-khan-portfolio.vercel.app](https://arif-khan-portfolio.vercel.app)**
+
+</div>
 
 <br/>
 
@@ -106,9 +110,9 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 
 <h3 align="center"><img src="assets/h-neuroai.svg" alt="NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)"/></h3>
 
-> Final Year Project — Team Lead (team of 3)
+<div align="center">
 
-
+*Final Year Project — Team Lead (team of 3)*
 
 [![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zeKYup9Rga8)
 
@@ -137,13 +141,15 @@ An AI system for automated brain tumor segmentation on MRI scans, with grade pre
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
 <h3 align="center"><img src="assets/h-gpa.svg" alt="Agentic GPA Calculation System"/></h3>
 
->  End-to-End LangGraph Pipeline — Solo project
+<div align="center">
 
-
+*End-to-End LangGraph Pipeline — Solo project*
 
 [![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/Z2Cbma3yKYY)
 
@@ -174,13 +180,15 @@ A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:ff6b35&height=6" width="100%"/>
 
 <h3 align="center"><img src="assets/h-uoli.svg" alt="UOLI AI Assistant — Multi-Agent RAG Chatbot"/></h3>
 
-> Built alone — awaiting university deployment
+<div align="center">
 
-
+*Built alone — awaiting university deployment*
 
 [![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YpSCygFuMA8)
 
@@ -211,6 +219,8 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 ![LangSmith](https://img.shields.io/badge/LangSmith-FFA500?style=flat-square&logo=python&logoColor=white)
 ![Valkey](https://img.shields.io/badge/Valkey_Cache-412991?style=flat-square&logo=redis&logoColor=white)
 ![BM25](https://img.shields.io/badge/BM25-1a0533?style=flat-square&logo=python&logoColor=FFD700)
+
+</div>
 
 ---
 
@@ -304,4 +314,4 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CCFBB,35:7B3FBF,70:C62A88,100:F0955F&height=130&section=footer" width="100%"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting. Portfolio: arif-khan-portfolio.vercel.app"/>
