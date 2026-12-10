@@ -30,7 +30,7 @@
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center"><img src="assets/h-about.svg" alt="About Me"/></h2>
 
 > *"I don't just build models — I build complete, production-ready AI systems, end-to-end."*
 
@@ -78,7 +78,7 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center"><img src="assets/h-stats.svg" alt="GitHub Stats"/></h2>
 
 <div align="center">
 
@@ -88,30 +88,28 @@ I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from *
 
 ---
 
-## 🎯 Results in Numbers
+<h2 align="center"><img src="assets/h-results.svg" alt="Results in Numbers"/></h2>
 
 <img src="assets/impact.svg" width="100%" alt="Results in numbers: RAGAS faithfulness 0.55 to 0.80, context recall 0.55 to 0.87, 11 departments and 3 languages, Whole Tumor Dice above 89 percent, 5,825 chunks, 98 percent R squared"/>
 
 ---
 
-## 🗺️ How I Build AI Systems
+<h2 align="center"><img src="assets/h-build.svg" alt="How I Build AI Systems"/></h2>
 
 <img src="assets/architecture.svg" width="100%" alt="How I build AI systems: an LLM agents and RAG pipeline, a medical deep learning pipeline, and the serving stack"/>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center"><img src="assets/h-projects.svg" alt="Featured Projects"/></h2>
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:6a0572&height=6" width="100%"/>
 
-### 🧠 NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)
+<h3 align="center"><img src="assets/h-neuroai.svg" alt="NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)"/></h3>
 > Final Year Project — Team Lead (team of 3)
 
 
 
-![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-
-(https://youtu.be/zeKYup9Rga8)
+[![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zeKYup9Rga8)
 
 An AI system for automated brain tumor segmentation on MRI scans, with grade prediction and clinical PDF reports.
 
@@ -140,14 +138,12 @@ An AI system for automated brain tumor segmentation on MRI scans, with grade pre
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
-### 📊 Agentic GPA Calculation System
+<h3 align="center"><img src="assets/h-gpa.svg" alt="Agentic GPA Calculation System"/></h3>
 >  End-to-End LangGraph Pipeline — Solo project
 
 
 
-![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-
-(https://youtu.be/Z2Cbma3yKYY)*
+[![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/Z2Cbma3yKYY)
 
 A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-in-the-Loop review app.
 
@@ -178,14 +174,12 @@ A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:ff6b35&height=6" width="100%"/>
 
-### 🎓 UOLI AI Assistant — Multi-Agent RAG Chatbot
+<h3 align="center"><img src="assets/h-uoli.svg" alt="UOLI AI Assistant — Multi-Agent RAG Chatbot"/></h3>
 > Built alone — awaiting university deployment
 
 
 
-![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-
-(https://youtu.be/YpSCygFuMA8)
+[![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YpSCygFuMA8)
 
 A university chatbot for 11 departments: a LangGraph supervisor routes each question to 1 of 6 specialist agents, with advanced retrieval over 5,825 chunks.
 
@@ -217,7 +211,7 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 
 ---
 
-## 🛠️ Technology Arsenal
+<h2 align="center"><img src="assets/h-tech.svg" alt="Technology Arsenal"/></h2>
 
 <div align="center">
 
@@ -263,7 +257,7 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 
 ---
 
-## 📅 My AI Journey
+<h2 align="center"><img src="assets/h-journey.svg" alt="My AI Journey"/></h2>
 
 <div align="center">
 
@@ -289,7 +283,7 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 
 <br/>
 
-### Let's Build Something Together
+<h3 align="center"><img src="assets/h-contact.svg" alt="Let's Build Something Together"/></h3>
 
 **Seeking remote AI Engineer and Agentic AI Engineer roles**
 
@@ -307,4 +301,4 @@ A university chatbot for 11 departments: a LangGraph supervisor routes each ques
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,40:c62a88,70:6a0572,100:1a0533&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CCFBB,35:7B3FBF,70:C62A88,100:F0955F&height=130&section=footer" width="100%"/>
