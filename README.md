@@ -4,170 +4,307 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=F0955F&center=true&vCenter=true&width=760&lines=AI+Engineer+%C2%B7+Agentic+AI+%C2%B7+LLMs+%C2%B7+RAG;UOLI+AI+Assistant%3A+11+departments%2C+3+languages;NeuroAI%3A+brain+tumor+segmentation%2C+Dice+above+89%25;Open+to+remote+AI+Engineer+roles)](https://arif-khan-portfolio.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=FF6B35&center=true&vCenter=true&random=false&width=760&lines=Autonomous+AI+Agents+%7C+LangGraph+%7C+LangChain;Medical+AI+%7C+Brain+Tumor+Segmentation+%28NeuroAI%29;Multi-Agent+RAG+%7C+Hybrid+Search+%7C+GraphRAG;BSCS+Graduate+%7C+University+of+Loralai%2C+Pakistan;Open+to+Remote+AI+%26+Agentic+AI+Engineer+Roles)](https://git.io/typing-svg)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-arif--khan--portfolio.vercel.app-F0955F?style=for-the-badge&logo=vercel&logoColor=F0955F&labelColor=1A1714)](https://arif-khan-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arif--khan--ai--engineer-4CCFBB?style=for-the-badge&logo=linkedin&logoColor=4CCFBB&labelColor=1A1714)](https://www.linkedin.com/in/arif-khan-ai-engineer)
-[![Email](https://img.shields.io/badge/Email-arifeng171%40gmail.com-F0ECE6?style=for-the-badge&logo=gmail&logoColor=F0ECE6&labelColor=1A1714)](mailto:arifeng171@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-ai-engineer)
+&nbsp;
+[![Email](https://img.shields.io/badge/Gmail-arifeng171%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifeng171@gmail.com)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-Arifkhan171-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arifkhan171)
+
+<br/>
+
+![Open to Work](https://img.shields.io/badge/Open_to_Work-Remote_AI_Roles-2ea44f?style=flat-square)
+&nbsp;
+![Focus](https://img.shields.io/badge/Focus-Agentic_AI_Systems-c62a88?style=flat-square)
+&nbsp;
+![Location](https://img.shields.io/badge/Based_In-Pakistan-6a0572?style=flat-square)
+&nbsp;
+![Experience](https://img.shields.io/badge/Building_AI-Since_2023-ff6b35?style=flat-square)
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ff6b35,50:c62a88,100:6a0572&height=8" width="100%"/>
 
-## About me
+---
 
-I am an AI Engineer at the **University of Loralai**, Pakistan, with a **BS in Computer Science (CGPA 3.73)**. I have been building AI systems since 2023: LLM agents, RAG pipelines and medical deep learning models, from the first prototype to a tested system.
+## 👨‍💻 About Me
+
+> *"I don't just build models — I build complete, production-ready AI systems, end-to-end."*
+
+I am an AI Engineer based in 🇵🇰 **Pakistan** with a **BSCS degree** from **University of Loralai** and I have been building AI systems since 2023. Portfolio: **[arif-khan-portfolio.vercel.app](https://arif-khan-portfolio.vercel.app)**
+
+<br/>
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
 
 | | |
 |:---:|:---|
-| 🔭 | Built the **UOLI AI Assistant** alone: a multi-agent RAG chatbot for 11 departments |
-| 🧠 | Led a **team of 3** on **NeuroAI**, a brain tumor segmentation system |
-| 🌱 | Learning **advanced LangGraph patterns and evaluation** |
-| 🎯 | Looking for **remote AI Engineer / Agentic AI Engineer** roles |
+| 🔭 | Built the **UOLI AI Assistant** alone (6-agent RAG chatbot) |
+| 🌱 | Learning **GraphRAG, ColBERT, Advanced LangGraph** |
+| 🎯 | Targeting **Remote AI / Agentic AI Engineer** roles |
+| 💬 | Ask me about **Agentic AI, LangGraph, Medical DL** |
 | ⚡ | Fun fact: **from zero Python in 2022 to AI Engineer** |
+| 📧 | **arifeng171@gmail.com** |
+
+</td>
+<td valign="top" width="50%">
+
+<div align="center">
+
+**Skill Proficiency**
 
 <br/>
+
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Expert_95%25-c62a88?style=for-the-badge&logo=python&logoColor=white)
+
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-Advanced_82%25-6a0572?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+![RAG Systems](https://img.shields.io/badge/RAG_Systems-Advanced_80%25-5b0064?style=for-the-badge&logo=openai&logoColor=white)
+
+![Backend and DB](https://img.shields.io/badge/Backend_%26_DB-Proficient_70%25-ff6b35?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![MLOps](https://img.shields.io/badge/MLOps-Growing_55%25-d4481c?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Arifkhan171&theme=radical&hide_border=true&background=1a0533&ring=FF6B35&fire=c62a88&currStreakLabel=FFD700&sideLabels=FFB347&currStreakNum=FFD700&sideNums=FFD700&dates=FFB347)](https://github.com/Arifkhan171)
+
+</div>
+
+---
+
+## 🎯 Results in Numbers
 
 <img src="assets/impact.svg" width="100%" alt="Results in numbers: RAGAS faithfulness 0.55 to 0.80, context recall 0.55 to 0.87, 11 departments and 3 languages, Whole Tumor Dice above 89 percent, 5,825 chunks, 98 percent R squared"/>
 
-<br/><br/>
+---
+
+## 🗺️ How I Build AI Systems
 
 <img src="assets/architecture.svg" width="100%" alt="How I build AI systems: an LLM agents and RAG pipeline, a medical deep learning pipeline, and the serving stack"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
-## Featured projects
+## 🚀 Featured Projects
 
-### 🎓 UOLI AI Assistant — multi-agent RAG chatbot
-`Built alone` · `Awaiting university deployment` · `Private repository`
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:6a0572&height=6" width="100%"/>
 
-[![Watch demo](https://img.shields.io/badge/Watch_demo-YouTube-F0955F?style=for-the-badge&logo=youtube&logoColor=F0955F&labelColor=1A1714)](https://youtu.be/VaxwXmEwHWs)
-[![Case study](https://img.shields.io/badge/Case_study-Portfolio-4CCFBB?style=for-the-badge&logo=vercel&logoColor=4CCFBB&labelColor=1A1714)](https://arif-khan-portfolio.vercel.app/projects/uoli-ai-assistant)
+### 🧠 NeuroAI — Brain Tumor Segmentation & Clinical Analysis System (3-Engineer Team)
+> Final Year Project — Team Lead (team of 3)
 
-A university chatbot for 11 departments that answers in English, Urdu and Roman Urdu. A LangGraph supervisor routes each question to 1 of 6 specialist agents, and every answer is grounded in the university's own pages.
 
-| Part | Details |
-|---|---|
-| 🤖 **Agents** | Supervisor + 6 specialist agents: admissions, fees, faculty, campus, policy, general |
-| 🔍 **Retrieval** | Graph RAG, BM25 + vector hybrid search, Cross-Encoder re-ranking, parent-child chunks, 5,825 chunks |
-| ⚡ **Speed** | About 2 seconds per answer, milliseconds from the Valkey semantic cache |
-| 🛡️ **Answer checks** | Safety check before, grounding check after, source citations |
-| 📊 **Observability** | Custom tracing, 18-page admin dashboard, RAGAS: faithfulness 0.55 → 0.80, context recall 0.55 → 0.87 |
-| 🧪 **Testing** | Tested with 15+ students and faculty |
 
-![LangGraph](https://img.shields.io/badge/LangGraph-231F1B?style=flat-square&logo=langchain&logoColor=F0955F)
-![LangChain](https://img.shields.io/badge/LangChain-231F1B?style=flat-square&logo=langchain&logoColor=F0955F)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-231F1B?style=flat-square&logo=databricks&logoColor=F0955F)
-![Valkey](https://img.shields.io/badge/Valkey-231F1B?style=flat-square&logo=redis&logoColor=F0955F)
-![FastAPI](https://img.shields.io/badge/FastAPI-231F1B?style=flat-square&logo=fastapi&logoColor=F0955F)
-![Docker](https://img.shields.io/badge/Docker-231F1B?style=flat-square&logo=docker&logoColor=F0955F)
-![RAGAS](https://img.shields.io/badge/RAGAS-231F1B?style=flat-square&logo=python&logoColor=F0955F)
+![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
-<br/>
-
-### 🧠 NeuroAI — brain tumor segmentation and analysis
-`Final Year Project` · `Team Lead, team of 3`
-
-[![Watch demo](https://img.shields.io/badge/Watch_demo-YouTube-F0955F?style=for-the-badge&logo=youtube&logoColor=F0955F&labelColor=1A1714)](https://youtu.be/zeKYup9Rga8)
-[![Repository](https://img.shields.io/badge/Code-brain--tumor--segmentation-4CCFBB?style=for-the-badge&logo=github&logoColor=4CCFBB&labelColor=1A1714)](https://github.com/Arifkhan171/brain-tumor-segmentation)
+(https://youtu.be/zeKYup9Rga8)
 
 An AI system for automated brain tumor segmentation on MRI scans, with grade prediction and clinical PDF reports.
 
-| Part | Details |
+<details>
+<summary><b>🔍 Click to explore project details</b></summary>
+<br/>
+
+| Component | Details |
 |---|---|
-| 🎯 **Segmentation** | 3-model ensemble (DynUNet, SwinUNETR, SegResNet) on BraTS 2020: Dice above 89% whole tumor, 85% tumor core, 77% enhancing tumor |
-| 🔬 **Grade prediction** | XGBoost HGG / LGG classifier explained with SHAP, 30 radiomics features per scan |
+| 📥 **Scan Ingestion** | Automated MRI loading, preprocessing and normalization |
+| 🔬 **Segmentation** | 3-model ensemble (DynUNet, SwinUNETR, SegResNet) on BraTS 2020, Whole Tumor Dice above 89% |
+| 🎯 **Grade Prediction** | XGBoost HGG/LGG classifier with SHAP, 30 radiomics features per scan |
+| 📋 **Clinical Reports** | Automated per-patient report generation |
 | 🖥️ **Interface** | Streamlit app with 3D MRI viewer and scan history comparison |
-| 📋 **Reports** | Automatic PDF clinical report, about 8 minutes from upload |
 
-![PyTorch](https://img.shields.io/badge/PyTorch-231F1B?style=flat-square&logo=pytorch&logoColor=4CCFBB)
-![MONAI](https://img.shields.io/badge/MONAI-231F1B?style=flat-square&logo=python&logoColor=4CCFBB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-231F1B?style=flat-square&logo=tensorflow&logoColor=4CCFBB)
-![XGBoost](https://img.shields.io/badge/XGBoost-231F1B?style=flat-square&logo=python&logoColor=4CCFBB)
-![SHAP](https://img.shields.io/badge/SHAP-231F1B?style=flat-square&logo=python&logoColor=4CCFBB)
-![Streamlit](https://img.shields.io/badge/Streamlit-231F1B?style=flat-square&logo=streamlit&logoColor=4CCFBB)
+</details>
 
 <br/>
 
-### 📊 AcadTrack — agentic GPA calculation system
-`Solo project`
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![MONAI](https://img.shields.io/badge/MONAI-00ADEF?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-[![Watch demo](https://img.shields.io/badge/Watch_demo-YouTube-F0955F?style=for-the-badge&logo=youtube&logoColor=F0955F&labelColor=1A1714)](https://youtu.be/Z2Cbma3yKYY)
-[![Repository](https://img.shields.io/badge/Code-ai--gpa--automation--agent-4CCFBB?style=for-the-badge&logo=github&logoColor=4CCFBB&labelColor=1A1714)](https://github.com/Arifkhan171/ai-gpa-automation-agent)
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:c62a88&height=6" width="100%"/>
 
-A LangGraph workflow that reads Excel mark sheets from Google Drive and calculates GPA and CGPA with the HEC Pakistan formula, with a Next.js + FastAPI dashboard for 3 roles.
+### 📊 Agentic GPA Calculation System
+>  End-to-End LangGraph Pipeline — Solo project
 
-| Part | Details |
+
+
+![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+
+(https://youtu.be/Z2Cbma3yKYY)*
+
+A LangGraph GPA system with a Next.js + FastAPI dashboard and a Streamlit Human-in-the-Loop review app.
+
+<details>
+<summary><b>🔍 Click to explore project details</b></summary>
+<br/>
+
+| Component | Details |
 |---|---|
-| 📂 **Data source** | Excel mark sheets from Google Drive (20 student files in about 5 minutes) |
-| ✅ **Validation** | 22 edge-case rules with Pydantic v2, Human-in-the-Loop review before saving |
-| 🧮 **GPA engine** | HEC Pakistan formula: GPA, CGPA, letter grades |
-| 🗄️ **Data layer** | SQLAlchemy + PostgreSQL with audit log |
-| 📜 **Transcripts** | QR-verified PDF transcripts |
-| 🖥️ **Dashboards** | Next.js + FastAPI for Student, Coordinator and Controller of Examinations; Streamlit review app |
+| 📂 **Data Source** | Reads mark sheets directly from Google Drive |
+| ✅ **Validation Engine** | 22 edge-case rules enforced via Pydantic v2 |
+| 🧮 **GPA Engine** | HEC Pakistan formula — GPA and CGPA with letter grades |
+| 🗄️ **Data Layer** | SQLAlchemy ORM to PostgreSQL / SQLite with audit trails |
+| 📜 **Transcripts** | Auto-generates formatted student transcripts |
+| 🖥️ **Dashboard** | Next.js + FastAPI for 3 roles, Streamlit HITL review with approval workflow |
+| 👤 **Team** | Solo project: designed and built alone |
 
-![LangGraph](https://img.shields.io/badge/LangGraph-231F1B?style=flat-square&logo=langchain&logoColor=F0955F)
-![Next.js](https://img.shields.io/badge/Next.js-231F1B?style=flat-square&logo=nextdotjs&logoColor=F0955F)
-![FastAPI](https://img.shields.io/badge/FastAPI-231F1B?style=flat-square&logo=fastapi&logoColor=F0955F)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-231F1B?style=flat-square&logo=postgresql&logoColor=F0955F)
-![Streamlit](https://img.shields.io/badge/Streamlit-231F1B?style=flat-square&logo=streamlit&logoColor=F0955F)
-![Google Drive API](https://img.shields.io/badge/Google_Drive_API-231F1B?style=flat-square&logo=googledrive&logoColor=F0955F)
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Tech stack
-
-<div align="center">
-
-**LLMs and agents**<br/>
-![Python](https://img.shields.io/badge/Python-1A1714?style=for-the-badge&logo=python&logoColor=F0955F)
-![LangChain](https://img.shields.io/badge/LangChain-1A1714?style=for-the-badge&logo=langchain&logoColor=F0955F)
-![LangGraph](https://img.shields.io/badge/LangGraph-1A1714?style=for-the-badge&logo=langchain&logoColor=F0955F)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-1A1714?style=for-the-badge&logo=openai&logoColor=F0955F)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-1A1714?style=for-the-badge&logo=databricks&logoColor=F0955F)
-![Pydantic](https://img.shields.io/badge/Pydantic-1A1714?style=for-the-badge&logo=pydantic&logoColor=F0955F)
-
-**Deep learning and ML**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-1A1714?style=for-the-badge&logo=pytorch&logoColor=4CCFBB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1A1714?style=for-the-badge&logo=tensorflow&logoColor=4CCFBB)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1A1714?style=for-the-badge&logo=scikitlearn&logoColor=4CCFBB)
-![Pandas](https://img.shields.io/badge/Pandas-1A1714?style=for-the-badge&logo=pandas&logoColor=4CCFBB)
-![NumPy](https://img.shields.io/badge/NumPy-1A1714?style=for-the-badge&logo=numpy&logoColor=4CCFBB)
-
-**Backend and tools**<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-1A1714?style=for-the-badge&logo=fastapi&logoColor=F0ECE6)
-![Next.js](https://img.shields.io/badge/Next.js-1A1714?style=for-the-badge&logo=nextdotjs&logoColor=F0ECE6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1A1714?style=for-the-badge&logo=postgresql&logoColor=F0ECE6)
-![Docker](https://img.shields.io/badge/Docker-1A1714?style=for-the-badge&logo=docker&logoColor=F0ECE6)
-![Streamlit](https://img.shields.io/badge/Streamlit-1A1714?style=for-the-badge&logo=streamlit&logoColor=F0ECE6)
-![Git](https://img.shields.io/badge/Git-1A1714?style=for-the-badge&logo=git&logoColor=F0ECE6)
-
-</div>
+</details>
 
 <br/>
 
-<div align="center">
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B6B?style=flat-square&logo=python&logoColor=white)
+![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=google-drive&logoColor=white)
+![Pydantic v2](https://img.shields.io/badge/Pydantic%20v2-E92063?style=flat-square&logo=python&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
-[![GitHub streak](https://streak-stats.demolab.com?user=Arifkhan171&hide_border=true&background=1A1714&stroke=332D27&ring=F0955F&fire=4CCFBB&currStreakNum=F0ECE6&sideNums=F0ECE6&currStreakLabel=F0955F&sideLabels=ABA197&dates=ABA197)](https://github.com/Arifkhan171)
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1a0533,100:ff6b35&height=6" width="100%"/>
 
-</div>
+### 🎓 UOLI AI Assistant — Multi-Agent RAG Chatbot
+> Built alone — awaiting university deployment
+
+
+
+![YouTube Demo](https://img.shields.io/badge/▶️_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+
+(https://youtu.be/YpSCygFuMA8)
+
+A university chatbot for 11 departments: a LangGraph supervisor routes each question to 1 of 6 specialist agents, with advanced retrieval over 5,825 chunks.
+
+<details>
+<summary><b>🔍 Click to explore project details</b></summary>
+<br/>
+
+| Component | Details |
+|---|---|
+| 🤖 **Agent Architecture** | 6 specialist agents: admissions, fees, faculty, campus, policy, general |
+| 🔍 **Hybrid Retrieval** | ChromaDB dense + BM25 sparse via Reciprocal Rank Fusion |
+| 🎯 **Reranking** | Cross-encoder reranking for precision-optimized results |
+| 🕸️ **GraphRAG** | Knowledge graph-enhanced multi-hop retrieval |
+| 🔄 **CRAG** | Corrective RAG for hallucination reduction |
+| 🗂️ **Parent-Child** | Hierarchical chunk retrieval for context coherence |
+| 🌐 **Multilingual** | English, Urdu and Roman Urdu |
+| 📊 **Observability** | Custom tracing, 18-page admin dashboard, RAGAS evaluation (faithfulness 0.55 → 0.80) |
+
+</details>
 
 <br/>
 
-<img src="assets/journey.svg" width="100%" alt="My AI journey from 2022 to 2026"/>
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B6B?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logo=python&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-FFA500?style=flat-square&logo=python&logoColor=white)
+![Valkey](https://img.shields.io/badge/Valkey_Cache-412991?style=flat-square&logo=redis&logoColor=white)
+![BM25](https://img.shields.io/badge/BM25-1a0533?style=flat-square&logo=python&logoColor=FFD700)
 
-<br/>
+---
+
+## 🛠️ Technology Arsenal
 
 <div align="center">
 
-### Let's build something together
+[![My Skills](https://skillicons.dev/icons?i=py,tensorflow,pytorch,opencv,sklearn,postgres,sqlite,git,github,vscode,linux,docker&theme=dark&perline=12)](https://skillicons.dev)
 
-**Open to remote AI Engineer and Agentic AI Engineer roles**
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/See_my_portfolio-F0955F?style=for-the-badge&logo=vercel&logoColor=1A1714)](https://arif-khan-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-4CCFBB?style=for-the-badge&logo=linkedin&logoColor=1A1714)](https://www.linkedin.com/in/arif-khan-ai-engineer)
-[![Email](https://img.shields.io/badge/Send_an_email-F0ECE6?style=for-the-badge&logo=gmail&logoColor=1A1714)](mailto:arifeng171@gmail.com)
+**Agentic AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B6B?style=for-the-badge&logo=python&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-FFA500?style=for-the-badge&logo=python&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=for-the-badge&logo=python&logoColor=white)
+
+**Deep Learning and ML**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Backend and Databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
+
+---
+
+## 📅 My AI Journey
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║                     ARIF'S  AI  JOURNEY                            ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  2022  ✦  Python from scratch  •  First algorithms  •  Curiosity  ║
+║  2023  ✦  Feature Engineering  •  ML Algorithms  •  Real projects  ║
+║  2024  ✦  Deep Learning  •  CNNs  •  Medical AI  NeuroAI FYP       ║
+║  2025  ✦  Agentic AI  •  LangGraph  •  Multi-Agent RAG Systems     ║
+║  2026  ✦  BSCS Graduate  •  Production AI Systems  •  Remote Work  ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a0533,50:6a0572,100:c62a88&height=8" width="100%"/>
+
+<br/>
+
+### Let's Build Something Together
+
+**Seeking remote AI Engineer and Agentic AI Engineer roles**
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-ai-engineer)
+&nbsp;&nbsp;
+[![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifeng171@gmail.com)
+
+<br/>
+
+*If my work inspires you — a star on any repo means the world to me!*
+
+<br/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,40:c62a88,70:6a0572,100:1a0533&height=130&section=footer" width="100%"/>
